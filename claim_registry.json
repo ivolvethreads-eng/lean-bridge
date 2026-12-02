@@ -1,0 +1,38 @@
+{
+  "sat_np_complete": {
+    "phrases": [
+      "sat is np-complete",
+      "sat is np complete"
+    ],
+    "lean": "theorem prj199_sat_np_complete : Complexity.NPComplete Complexity.SAT.language := Complexity.SAT.NPComplete_language"
+  },
+  "three_sat_np_complete": {
+    "phrases": [
+      "3sat is np-complete",
+      "3-sat is np-complete",
+      "threesat is np-complete",
+      "3sat is np complete"
+    ],
+    "lean": "theorem prj199_three_sat_np_complete : Complexity.NPComplete Complexity.SAT.ThreeSAT.language := Complexity.SAT.ThreeSAT.NPComplete_language"
+  },
+  "p_subset_np": {
+    "phrases": [
+      "every problem in p is also in np",
+      "p is a subset of np",
+      "p subset np"
+    ],
+    "lean": "theorem prj199_p_subset_np : ∀ {L : Complexity.Language}, L ∈ Complexity.P → L ∈ Complexity.NP := fun h => Complexity.P_subset_NP h"
+  },
+  "cnfsat_to_3sat": {
+    "phrases": [
+      "cnf-sat reduces to 3sat",
+      "cnfsat reduces to threesat",
+      "cnfsat reduces to 3sat",
+      "cnf sat has a polynomial time reduction to 3sat",
+      "cnf-sat has a polynomial-time reduction to 3sat",
+      "cnf sat reduces to 3sat",
+      "cnf-sat ≤p 3sat"
+    ],
+    "lean": "theorem prj199_cnfsat_to_3sat : Complexity.SAT.CNFSAT.language ≤ₚ Complexity.SAT.ThreeSAT.language := Complexity.SAT.ThreeSAT.cnfsat_le_language"
+  }
+}

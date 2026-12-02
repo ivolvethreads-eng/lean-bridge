@@ -1,0 +1,11 @@
+name = "prj199"
+version = "0.2.0"
+defaultTargets = ["PRJ199"]
+
+[[require]]
+name = "complexitylib"
+git = "https://github.com/SamuelSchlesinger/complexitylib-v1"
+rev = "dev"
+
+[[lean_lib]]
+name = "PRJ199"
